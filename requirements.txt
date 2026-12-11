@@ -1,0 +1,7 @@
+numpy
+pandas
+matplotlib
+scikit-learn>=1.5
+imbalanced-learn
+lightgbm
+shap

@@ -1,0 +1,12 @@
+model,params,cv_pr_auc,std
+Lojistik Regresyon,{'model__C': 0.01},0.2047600994142917,0.007904749107412765
+Lojistik Regresyon,{'model__C': 0.1},0.2040995201611151,0.007563264624761821
+Lojistik Regresyon,{'model__C': 1.0},0.20375211248697112,0.0073259598350652565
+LightGBM,"{'model__n_estimators': 200, 'model__num_leaves': 15}",0.16654097867345616,0.007647408685136932
+LightGBM,"{'model__n_estimators': 200, 'model__num_leaves': 31}",0.15145625085389933,0.010614969093369083
+LightGBM,"{'model__n_estimators': 400, 'model__num_leaves': 15}",0.16985279119935856,0.004336985662493577
+LightGBM,"{'model__n_estimators': 400, 'model__num_leaves': 31}",0.1581514808022147,0.006799090832082797
+MLP,"{'model__hidden_layer_sizes': (32,), 'model__max_iter': 10}",0.19626183474292716,0.0018159797130921206
+MLP,"{'model__hidden_layer_sizes': (32,), 'model__max_iter': 25}",0.17886159298009474,0.0035073970811142787
+MLP,"{'model__hidden_layer_sizes': (64, 32), 'model__max_iter': 10}",0.15703497735727975,0.004503531279903628
+MLP,"{'model__hidden_layer_sizes': (64, 32), 'model__max_iter': 25}",0.15157318716736112,0.0005975945043856501
